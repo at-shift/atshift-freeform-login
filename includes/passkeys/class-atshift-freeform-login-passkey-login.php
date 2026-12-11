@@ -120,6 +120,7 @@ class Atshift_Freeform_Login_Passkey_Login {
 					'unsupported'    => __( 'This browser does not support passkeys.', 'atshift-freeform-login' ),
 					'authenticating' => __( 'Waiting for your passkey...', 'atshift-freeform-login' ),
 					'failed'         => __( 'Passkey login failed.', 'atshift-freeform-login' ),
+					'canceled'       => __( 'The passkey request was canceled, timed out, or not allowed. Please try again.', 'atshift-freeform-login' ),
 				),
 			)
 		);

@@ -174,7 +174,8 @@
 
   const registerPasskey = async (root) => {
     if (!supportsPasskeys()) {
-      throw new Error(config.messages.unsupported);
+      setStatus(root, config.messages.unsupported);
+      return;
     }
 
     setStatus(root, config.messages.registering);
@@ -278,7 +279,10 @@
       if (registeredCount !== null) {
         refreshCredentialCount(root, registeredCount);
       }
-      setStatus(root, error.message || config.messages.failed);
+      const canceled = error.name === 'NotAllowedError' || error.name === 'AbortError';
+      setStatus(root, canceled
+        ? config.messages.canceled
+        : (error.responseData && error.message) || config.messages.failed);
     } finally {
       activeButton.removeAttribute('aria-busy');
       activeButton.disabled = false;

@@ -188,6 +188,7 @@ class Atshift_Freeform_Login_Passkey_Profile {
 					'registered'  => __( 'Passkey registered.', 'atshift-freeform-login' ),
 					'deleted'     => __( 'Passkey deleted.', 'atshift-freeform-login' ),
 					'failed'      => __( 'Passkey operation failed.', 'atshift-freeform-login' ),
+					'canceled'    => __( 'The passkey request was canceled, timed out, or not allowed. Please try again.', 'atshift-freeform-login' ),
 					'delete'      => __( 'Delete', 'atshift-freeform-login' ),
 					'confirmDelete' => __( 'Delete this passkey?', 'atshift-freeform-login' ),
 					'none'        => __( 'No passkeys are registered for this account.', 'atshift-freeform-login' ),

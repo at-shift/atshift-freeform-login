@@ -66,7 +66,9 @@
     const data = await response.json().catch(() => ({}));
 
     if (!response.ok) {
-      throw new Error(data.message || config.messages.failed);
+      const error = new Error(data.message || config.messages.failed);
+      error.responseData = data;
+      throw error;
     }
 
     return data;
@@ -146,7 +148,10 @@
 
       window.location.assign(verified.redirect || window.location.href);
     } catch (error) {
-      setStatus(root, error.message || config.messages.failed);
+      const canceled = error.name === 'NotAllowedError' || error.name === 'AbortError';
+      setStatus(root, canceled
+        ? config.messages.canceled
+        : (error.responseData && error.message) || config.messages.failed);
       button.disabled = false;
     }
   });

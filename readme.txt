@@ -4,7 +4,7 @@ Tags: login, custom login, login form, passkey, webauthn
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.4.4
+Stable tag: 2.4.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,11 @@ You can try the complete Pro design controls on one site for seven days without 
 4. The visual design editor provides grouped controls and responsive previews before login-screen changes are enabled.
 
 == Changelog ==
+
+= 2.4.5 =
+* Display translated messages when passkey registration or login is canceled, times out, or is not allowed, instead of exposing browser-generated English errors.
+* Updated all 14 bundled translations for passkey request messages.
+* Updated WebAuthn to 5.3.18, CBOR to 3.5.0, PKI Framework to 1.6.4, and Symfony Serializer to 7.4.26 with upstream security fixes.
 
 = 2.4.4 =
 * Confirmed compatibility with WordPress 7.2 and PHP 8.6.

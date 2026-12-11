@@ -2,6 +2,11 @@
 # Copyright (C) 2026 @shift
 # This file is distributed under the same license as the atshift-freeform-login package.
 #
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php
+#: includes/passkeys/class-atshift-freeform-login-passkey-login.php
+msgid "The passkey request was canceled, timed out, or not allowed. Please try again."
+msgstr "패스키 요청이 취소되었거나, 시간이 초과되었거나, 허용되지 않았습니다. 다시 시도해 주세요."
+
 msgid ""
 msgstr ""
 "Project-Id-Version: atshift Freeform Login 2.4.3\n"

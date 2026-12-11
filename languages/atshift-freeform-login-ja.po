@@ -1,3 +1,8 @@
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php
+#: includes/passkeys/class-atshift-freeform-login-passkey-login.php
+msgid "The passkey request was canceled, timed out, or not allowed. Please try again."
+msgstr "パスキーの操作がキャンセルされたか、時間切れになったか、許可されませんでした。もう一度お試しください。"
+
 msgid ""
 msgstr ""
 "Project-Id-Version: atshift Freeform Login 2.4.3\n"

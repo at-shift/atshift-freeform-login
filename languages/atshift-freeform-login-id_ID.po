@@ -1,3 +1,8 @@
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php
+#: includes/passkeys/class-atshift-freeform-login-passkey-login.php
+msgid "The passkey request was canceled, timed out, or not allowed. Please try again."
+msgstr "Permintaan kunci sandi dibatalkan, kehabisan waktu, atau tidak diizinkan. Silakan coba lagi."
+
 msgid ""
 msgstr ""
 "Project-Id-Version: atshift Freeform Login 2.4.3\n"
