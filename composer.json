@@ -7,6 +7,9 @@
     "php": ">=8.3",
     "web-auth/webauthn-lib": "^5.3"
   },
+  "conflict": {
+    "symfony/polyfill-uuid": ">=1.38.0"
+  },
   "config": {
     "allow-plugins": false,
     "platform": {

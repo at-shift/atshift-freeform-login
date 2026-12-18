@@ -4,7 +4,7 @@ Tags: login, custom login, login form, passkey, webauthn
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.4.7
+Stable tag: 2.4.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,9 @@ You can try the complete Pro design controls on one site for seven days without 
 4. The visual design editor provides grouped controls and responsive previews before login-screen changes are enabled.
 
 == Changelog ==
+
+= 2.4.8 =
+* Kept the bundled Symfony UUID polyfill at 1.37.0 for compatibility with the WordPress.org package checks. Other dependency updates from 2.4.7 are retained.
 
 = 2.4.7 =
 * Updated WebAuthn to 5.3.19 and refreshed compatible bundled dependencies without adding any new packages.
