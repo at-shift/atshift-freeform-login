@@ -35,4 +35,5 @@ return array(
     'Cose\\' => array($vendorDir . '/web-auth/cose-lib/src'),
     'CBOR\\' => array($vendorDir . '/spomky-labs/cbor-php/src'),
     'Brick\\Math\\' => array($vendorDir . '/brick/math/src'),
+    'AESKW\\' => array($vendorDir . '/spomky-labs/aes-key-wrap/src'),
 );

@@ -4,7 +4,7 @@ Tags: login, custom login, login form, passkey, webauthn
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.4.9
+Stable tag: 2.4.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,10 @@ You can try the complete Pro design controls on one site for seven days without 
 4. The visual design editor provides grouped controls and responsive previews before login-screen changes are enabled.
 
 == Changelog ==
+
+= 2.4.10 =
+* Updated the bundled WebAuthn library to 5.4.0, COSE to 4.9.0, and PKI Framework to 1.7.0.
+* Verified sign-in with a passkey registered before the update, and registration and sign-in with a new passkey after the update.
 
 = 2.4.9 =
 * Updated the bundled PKI Framework to 1.6.5 to include an upstream security fix.
